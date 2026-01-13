@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Data Visualization Dashboard</title>
+	<link rel="stylesheet" href="css\task1_style.css">
+	<script src="https://d3js.org/d3.v7.min.js"></script>
+	<script src="https://d3js.org/d3-geo.v3.min.js"></script>
+	<script src="https://d3js.org/d3-zoom.v3.min.js"></script>
+	<script src="https://d3js.org/d3-fetch.v3.min.js"></script>
+	<script src="https://d3js.org/d3-force.v3.min.js"></script>
+	<script src="https://d3js.org/d3-brush.v3.min.js"></script>
+</head>
+<body>
+
+	<section id="task1-section">
+		<h1>Task 1: World Power Plant Map with Fuel Type Clustering</h1>
+		<div id="container">
+			<div id="map-container">
+				<svg id="map" preserveAspectRatio="xMidYMid meet" viewBox="0 0 1200 700"></svg>
+			</div>
+			<div id="cluster-container">
+				<h2>Fuel Type Clusters</h2>
+				<svg id="cluster" preserveAspectRatio="xMidYMid meet" viewBox="0 0 400 700"></svg>
+				<p id="info">Click on a fuel type to filter</p>
+			</div>
+		</div>
+		<div id="timeline-container">
+			<h2>Commissioning Timeline</h2>
+			<svg id="timeline" preserveAspectRatio="xMidYMid meet" viewBox="0 0 1200 150"></svg>
+		</div>
+	</section>
+
+	<script src="js/task1/map.js"></script>
+	<script src="js/task1/cluster.js"></script>
+	<script src="js/task1/timeline.js"></script>
+</body>
+</html>

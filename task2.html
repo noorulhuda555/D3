@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Task 2: Motion Chart - GDP vs Life Expectancy</title>
+	<link rel="stylesheet" href="css/task2_style.css">
+	<script src="https://d3js.org/d3.v7.min.js"></script>
+	<script src="https://d3js.org/d3-geo.v3.min.js"></script>
+	<script src="https://d3js.org/d3-scale-chromatic.v3.min.js"></script>
+	<script src="https://d3js.org/d3-fetch.v3.min.js"></script>
+</head>
+<body>
+	<h1>Task 2: Motion Chart - GDP vs Life Expectancy</h1>
+	
+	<div id="motion-controls">
+		<button id="playPauseBtn">▶ Play</button>
+		<span id="yearDisplay">1960</span>
+		<input type="range" id="yearSlider" min="1960" max="2019" value="1960" step="1">
+	</div>
+
+	<div id="motionChartContainer">
+		<svg id="motionChart"></svg>
+		<div id="legend"></div>
+	</div>
+
+	<div id="choroplethContainer">
+		<h2>Life Expectancy Choropleth Map</h2>
+		<svg id="choroplethMap" preserveAspectRatio="xMidYMid meet" viewBox="0 0 1200 600"></svg>
+		<div id="choroplethLegend">
+			<span class="legend-label-low">Low</span>
+			<div class="legend-bar" id="legendBar"></div>
+			<span class="legend-label-high">High</span>
+		</div>
+	</div>
+
+	<div id="hierarchyContainer">
+		<h2>Continental Breakdown</h2>
+		<svg id="sunburstChart" preserveAspectRatio="xMidYMid meet" viewBox="0 0 800 800"></svg>
+	</div>
+
+	<script src="js/task2/motionChart.js"></script>
+	<script src="js/task2/chloropleth.js"></script>
+	<script src="js/task2/heirarchy.js"></script>
+</body>
+</html>
